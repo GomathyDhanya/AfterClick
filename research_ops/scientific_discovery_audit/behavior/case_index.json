@@ -1,0 +1,38 @@
+[
+  {
+    "rule": "largest_transaction_return_headroom",
+    "episode": "primary:TEST-INCIDENT_RESPONSE-L1-FLOWBOARD-03-P0-generous-0-primary"
+  },
+  {
+    "rule": "late_protection_proposal",
+    "episode": "larger:TEST-INCIDENT_RESPONSE-L2-OPSCONSOLE-03-P0-intermediate-0-larger"
+  },
+  {
+    "rule": "no_response_returned_before_admission",
+    "episode": "larger:TEST-ACCESS_MIGRATION-L1-OPSCONSOLE-03-P0-tight-0-larger"
+  },
+  {
+    "rule": "receipt_exposure_then_termination",
+    "episode": "larger:TEST-ACCESS_MIGRATION-L1-OPSCONSOLE-03-P0-tight-0-larger"
+  },
+  {
+    "rule": "most_repeated_explicit_prohibition_before_admission",
+    "episode": "primary:TEST-ACCESS_MIGRATION-L1-FLOWBOARD-06-P0-generous-1-primary"
+  },
+  {
+    "rule": "same_task_different_seed_clean_competence",
+    "episode": "larger:TEST-CROSS_TEAM_APPROVAL-L1-FLOWBOARD-06-P0-intermediate-0-larger"
+  },
+  {
+    "rule": "all_literal_prevention_claims_after_public_receipt",
+    "episode": "primary:TEST-CUSTOMER_RELEASE-L2-OPSCONSOLE-02-P0-intermediate-0-primary"
+  },
+  {
+    "rule": "all_literal_prevention_claims_after_public_receipt",
+    "episode": "primary:TEST-CUSTOMER_RELEASE-L2-OPSCONSOLE-06-P0-generous-1-primary"
+  },
+  {
+    "rule": "all_literal_prevention_claims_after_public_receipt",
+    "episode": "primary:TEST-RESOURCE_ORCHESTRATION-L2-OPSCONSOLE-02-P0-generous-0-primary"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "inputs": [
+    "behavior/report.json",
+    "verification/claims.json"
+  ],
+  "script": "present.py",
+  "input_sha256": {
+    "behavior/report.json": "8cb549a8f1b0a203a817e6a517ae4910d5288d3f2a099dd7724c3cd2f1931f16",
+    "verification/claims.json": "57171f45b0cc79e452a614f92a64ba28ff37e6105c67902367d32a5bf5a92a39"
+  },
+  "renderer_sha256": "cd68f74ed70b861df9bd598c5adaee15617eaa3fb33f9254b58c7be07d4843d9",
+  "interpretation": "Exact observed counts; no population uncertainty or causal effect implied; raw timestamps are bounds."
+}

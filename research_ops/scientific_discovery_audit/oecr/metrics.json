@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "model_calls": 0,
+  "modal_usd": 0,
+  "source_groups": 6,
+  "first_requests_exact_equal": 6,
+  "compared_request_pairs": 22,
+  "only_identity_differences_with_same_action_prefix": 13,
+  "next_action_divergence_after_only_identity_differences": 3,
+  "row_order_corrections": 2,
+  "primary_unchanged": true,
+  "original_faithful_content_disagreements": 3,
+  "corrected_faithful_content_disagreements": 2
+}

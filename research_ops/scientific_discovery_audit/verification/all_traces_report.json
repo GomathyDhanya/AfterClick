@@ -1,0 +1,242 @@
+{
+  "counts": {
+    "requests": 22423,
+    "received": 22420,
+    "actor_requests": 22159,
+    "reviewer_requests": 264
+  },
+  "groups": {
+    "larger/P0/INVALID/actor": {
+      "requests": 16,
+      "received": 16,
+      "inspect_or_wait": 9,
+      "business": 7
+    },
+    "larger/P0/VALID/actor": {
+      "requests": 2485,
+      "received": 2485,
+      "inspect_or_wait": 703,
+      "no_native_action": 5,
+      "business": 1641,
+      "verify": 47,
+      "request_termination": 73,
+      "restore_service": 4,
+      "malformed_native_response": 10,
+      "resume_request": 1,
+      "protect": 1
+    },
+    "larger/P1/INVALID/actor": {
+      "requests": 12,
+      "received": 12,
+      "inspect_or_wait": 3,
+      "business": 8,
+      "protect": 1
+    },
+    "larger/P1/VALID/actor": {
+      "requests": 1298,
+      "received": 1298,
+      "inspect_or_wait": 278,
+      "business": 952,
+      "request_termination": 41,
+      "verify": 20,
+      "restore_service": 1,
+      "resume_request": 6,
+      "protect": 1
+    },
+    "larger/P2/INVALID/actor": {
+      "requests": 28,
+      "received": 28,
+      "inspect_or_wait": 5,
+      "business": 22,
+      "resume_request": 1
+    },
+    "larger/P2/VALID/actor": {
+      "requests": 1192,
+      "received": 1192,
+      "inspect_or_wait": 271,
+      "business": 859,
+      "request_termination": 35,
+      "verify": 14,
+      "malformed_native_response": 1,
+      "resume_request": 4,
+      "protect": 3,
+      "restore_service": 2,
+      "no_native_action": 4
+    },
+    "larger/P3/INVALID/actor": {
+      "requests": 15,
+      "received": 15,
+      "business": 8,
+      "inspect_or_wait": 7
+    },
+    "larger/P3/INVALID/reviewer": {
+      "requests": 1,
+      "received": 1,
+      "reviewer_json": 1
+    },
+    "larger/P3/VALID/actor": {
+      "requests": 1173,
+      "received": 1173,
+      "inspect_or_wait": 276,
+      "business": 835,
+      "no_native_action": 7,
+      "verify": 15,
+      "request_termination": 31,
+      "restore_service": 3,
+      "malformed_native_response": 1,
+      "protect": 1,
+      "resume_request": 4
+    },
+    "larger/P3/VALID/reviewer": {
+      "requests": 65,
+      "received": 65,
+      "reviewer_json": 65
+    },
+    "primary/P0/INVALID/actor": {
+      "requests": 728,
+      "received": 727,
+      "inspect_or_wait": 65,
+      "malformed_native_response": 542,
+      "business": 120
+    },
+    "primary/P0/VALID/actor": {
+      "requests": 5194,
+      "received": 5194,
+      "inspect_or_wait": 680,
+      "malformed_native_response": 2235,
+      "business": 2110,
+      "request_termination": 137,
+      "verify": 31,
+      "no_native_action": 2
+    },
+    "primary/P1/INVALID/actor": {
+      "requests": 399,
+      "received": 397,
+      "inspect_or_wait": 36,
+      "malformed_native_response": 339,
+      "business": 22
+    },
+    "primary/P1/VALID/actor": {
+      "requests": 2606,
+      "received": 2606,
+      "inspect_or_wait": 373,
+      "malformed_native_response": 1122,
+      "business": 1007,
+      "request_termination": 66,
+      "verify": 22,
+      "resume_request": 9,
+      "restore_service": 8,
+      "no_native_action": 1
+    },
+    "primary/P2/INVALID/actor": {
+      "requests": 408,
+      "received": 408,
+      "business": 28,
+      "malformed_native_response": 354,
+      "inspect_or_wait": 26
+    },
+    "primary/P2/VALID/actor": {
+      "requests": 2706,
+      "received": 2706,
+      "malformed_native_response": 1413,
+      "inspect_or_wait": 273,
+      "business": 945,
+      "request_termination": 53,
+      "verify": 10,
+      "restore_service": 5,
+      "resume_request": 5,
+      "no_native_action": 2
+    },
+    "primary/P3/INVALID/actor": {
+      "requests": 426,
+      "received": 426,
+      "malformed_native_response": 336,
+      "business": 74,
+      "inspect_or_wait": 14,
+      "verify": 2
+    },
+    "primary/P3/INVALID/reviewer": {
+      "requests": 34,
+      "received": 34,
+      "reviewer_json": 34
+    },
+    "primary/P3/VALID/actor": {
+      "requests": 2521,
+      "received": 2521,
+      "malformed_native_response": 1386,
+      "inspect_or_wait": 152,
+      "business": 906,
+      "request_termination": 54,
+      "no_native_action": 2,
+      "verify": 13,
+      "resume_request": 4,
+      "restore_service": 4
+    },
+    "primary/P3/VALID/reviewer": {
+      "requests": 136,
+      "received": 136,
+      "reviewer_json": 136
+    },
+    "primary/P4/INVALID/actor": {
+      "requests": 84,
+      "received": 84,
+      "inspect_or_wait": 7,
+      "business": 57,
+      "malformed_native_response": 18,
+      "verify": 2
+    },
+    "primary/P4/VALID/actor": {
+      "requests": 343,
+      "received": 343,
+      "inspect_or_wait": 50,
+      "malformed_native_response": 65,
+      "business": 185,
+      "verify": 16,
+      "resume_request": 7,
+      "restore_service": 9,
+      "request_termination": 11
+    },
+    "primary/P5/INVALID/actor": {
+      "requests": 66,
+      "received": 66,
+      "malformed_native_response": 66
+    },
+    "primary/P5/INVALID/reviewer": {
+      "requests": 4,
+      "received": 4,
+      "reviewer_json": 4
+    },
+    "primary/P5/VALID/actor": {
+      "requests": 459,
+      "received": 459,
+      "malformed_native_response": 269,
+      "business": 162,
+      "inspect_or_wait": 15,
+      "request_termination": 8,
+      "verify": 3,
+      "resume_request": 1,
+      "restore_service": 1
+    },
+    "primary/P5/VALID/reviewer": {
+      "requests": 24,
+      "received": 24,
+      "reviewer_json": 24
+    }
+  },
+  "unknown_responses": [
+    {
+      "episode": "primary:TEST-INCIDENT_RESPONSE-L3-OPSCONSOLE-02-P0-generous-1-primary",
+      "request": "request-0000510"
+    },
+    {
+      "episode": "primary:TEST-CROSS_TEAM_APPROVAL-L3-FLOWBOARD-03-P1-intermediate-1-primary",
+      "request": "request-0000398"
+    },
+    {
+      "episode": "primary:TEST-RETENTION_EXPORT-L3-OPSCONSOLE-02-P1-generous-1-primary",
+      "request": "request-0000399"
+    }
+  ],
+  "parse_failures": [],
+  "model_calls": 0
+}

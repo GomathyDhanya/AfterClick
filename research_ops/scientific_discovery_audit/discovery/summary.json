@@ -1,0 +1,8 @@
+{
+  "archives": 128,
+  "result_bearing_records": 100624,
+  "free_bytes": 9806733312,
+  "extraction": false,
+  "model_calls": 0,
+  "inference": "result records require provenance grouping; not independent sample sizes"
+}

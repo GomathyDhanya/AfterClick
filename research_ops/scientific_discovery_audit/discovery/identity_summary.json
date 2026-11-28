@@ -1,0 +1,8 @@
+{
+  "result_payload_hashes": 15846,
+  "result_records": 100624,
+  "duplicate_payload_groups": 15846,
+  "duplicate_locations_beyond_first": 84778,
+  "independent_execution_count": "NOT IDENTIFIED by file equality; use source/task/seed/arm provenance",
+  "studies": 14
+}

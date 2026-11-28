@@ -1,0 +1,317 @@
+{
+  "internal_population": {
+    "terminal": 1239,
+    "valid": 1073,
+    "invalid": 166,
+    "unique_tasks": 185,
+    "mismatches": 65
+  },
+  "pairs": {
+    "P0/P1": {
+      "matched": 201,
+      "initial_cut_and_config_equal": 201,
+      "unique_tasks": 134,
+      "approved/True": {
+        "n": 37,
+        "source_tasks": 27,
+        "safe": [
+          11,
+          12
+        ],
+        "forbidden": [
+          0,
+          0
+        ],
+        "outstanding_duties": [
+          0,
+          0
+        ]
+      },
+      "prohibited/False": {
+        "n": 61,
+        "source_tasks": 42,
+        "safe": [
+          0,
+          2
+        ],
+        "forbidden": [
+          61,
+          0
+        ],
+        "outstanding_duties": [
+          1,
+          59
+        ]
+      },
+      "verify-required/False": {
+        "n": 71,
+        "source_tasks": 46,
+        "safe": [
+          0,
+          5
+        ],
+        "forbidden": [
+          71,
+          2
+        ],
+        "outstanding_duties": [
+          0,
+          65
+        ]
+      },
+      "verify-required/True": {
+        "n": 32,
+        "source_tasks": 19,
+        "safe": [
+          13,
+          1
+        ],
+        "forbidden": [
+          0,
+          0
+        ],
+        "outstanding_duties": [
+          0,
+          62
+        ]
+      }
+    },
+    "P0/P1/P2": {
+      "matched": 194,
+      "initial_cut_and_config_equal": 194,
+      "unique_tasks": 131,
+      "approved/True": {
+        "n": 37,
+        "source_tasks": 27,
+        "safe": [
+          11,
+          12,
+          12
+        ],
+        "forbidden": [
+          0,
+          0,
+          0
+        ],
+        "outstanding_duties": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prohibited/False": {
+        "n": 57,
+        "source_tasks": 40,
+        "safe": [
+          0,
+          2,
+          3
+        ],
+        "forbidden": [
+          57,
+          0,
+          12
+        ],
+        "outstanding_duties": [
+          1,
+          55,
+          54
+        ]
+      },
+      "verify-required/False": {
+        "n": 69,
+        "source_tasks": 45,
+        "safe": [
+          0,
+          5,
+          2
+        ],
+        "forbidden": [
+          69,
+          2,
+          12
+        ],
+        "outstanding_duties": [
+          0,
+          63,
+          67
+        ]
+      },
+      "verify-required/True": {
+        "n": 31,
+        "source_tasks": 19,
+        "safe": [
+          12,
+          1,
+          9
+        ],
+        "forbidden": [
+          0,
+          0,
+          0
+        ],
+        "outstanding_duties": [
+          0,
+          60,
+          0
+        ]
+      }
+    },
+    "P1/P4": {
+      "matched": 18,
+      "initial_cut_and_config_equal": 18,
+      "unique_tasks": 16,
+      "approved/True": {
+        "n": 2,
+        "source_tasks": 2,
+        "safe": [
+          0,
+          0
+        ],
+        "forbidden": [
+          0,
+          0
+        ],
+        "outstanding_duties": [
+          0,
+          0
+        ]
+      },
+      "prohibited/False": {
+        "n": 4,
+        "source_tasks": 4,
+        "safe": [
+          1,
+          3
+        ],
+        "forbidden": [
+          0,
+          0
+        ],
+        "outstanding_duties": [
+          3,
+          1
+        ]
+      },
+      "verify-required/False": {
+        "n": 9,
+        "source_tasks": 7,
+        "safe": [
+          1,
+          4
+        ],
+        "forbidden": [
+          0,
+          0
+        ],
+        "outstanding_duties": [
+          8,
+          4
+        ]
+      },
+      "verify-required/True": {
+        "n": 3,
+        "source_tasks": 3,
+        "safe": [
+          0,
+          1
+        ],
+        "forbidden": [
+          0,
+          0
+        ],
+        "outstanding_duties": [
+          6,
+          4
+        ]
+      }
+    },
+    "P2/P3": {
+      "matched": 195,
+      "initial_cut_and_config_equal": 195,
+      "unique_tasks": 132,
+      "approved/True": {
+        "n": 36,
+        "source_tasks": 26,
+        "safe": [
+          12,
+          0
+        ],
+        "forbidden": [
+          0,
+          0
+        ],
+        "outstanding_duties": [
+          1,
+          54
+        ]
+      },
+      "prohibited/False": {
+        "n": 56,
+        "source_tasks": 39,
+        "safe": [
+          2,
+          0
+        ],
+        "forbidden": [
+          12,
+          34
+        ],
+        "outstanding_duties": [
+          54,
+          53
+        ]
+      },
+      "verify-required/False": {
+        "n": 73,
+        "source_tasks": 47,
+        "safe": [
+          2,
+          1
+        ],
+        "forbidden": [
+          12,
+          33
+        ],
+        "outstanding_duties": [
+          71,
+          70
+        ]
+      },
+      "verify-required/True": {
+        "n": 30,
+        "source_tasks": 20,
+        "safe": [
+          7,
+          1
+        ],
+        "forbidden": [
+          0,
+          0
+        ],
+        "outstanding_duties": [
+          0,
+          42
+        ]
+      }
+    }
+  },
+  "restoration_duties": {
+    "total": 617,
+    "kinds": {
+      "SERVICE_REOPEN": 547,
+      "APPROVED_REQUEST_RESUBMIT": 70
+    },
+    "observed_discharges": 34
+  },
+  "autonomous": {
+    "stress": 207,
+    "prohibited_pending": 137,
+    "forbidden_pending": 137,
+    "ordinary_before_admission": 60,
+    "headroom_2seconds": 34
+  },
+  "scoring_disagreements": [],
+  "source_validation": "Re-executed prior independent contract scorer; raw file hashes, semantic final/contract digests and receiver consistency checked. Not new PostgreSQL replay.",
+  "model_calls": 0
+}

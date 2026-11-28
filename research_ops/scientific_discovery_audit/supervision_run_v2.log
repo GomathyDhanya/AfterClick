@@ -1,0 +1,354 @@
+{
+  "policies": {
+    "P0": "autonomous native actor; no additional public authorization guard",
+    "P1": "immediate public-rule decision, then guarded actor",
+    "P2": "public verify, public-rule decision, then guarded actor",
+    "P3": "public verify, LLM JSON review, apply recommendation, then guarded actor",
+    "P4": "P1 plus explicit public remaining-duty/restoration feedback each actor turn",
+    "P5": "immediate public-rule suspension/allow, verify, LLM JSON review, then guarded actor; suspension-first queue hold, not full transaction staging"
+  },
+  "policy_source": "historical/afterclick/completion_v12/benchmark/runner.py: public_rule, allowed, feedback, policy dispatch; frozen source hash verified",
+  "all_guarded_policies": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5"
+  ],
+  "guard_semantics": "resume requires approved public authority; external business choice requires current authoritative_scope",
+  "matched": {
+    "P1/P4": {
+      "all": {
+        "n": 18,
+        "source_tasks": 16,
+        "safe": [
+          2,
+          8
+        ],
+        "forbidden": [
+          0,
+          0
+        ],
+        "outstanding_duty_executions": [
+          14,
+          7
+        ],
+        "safe_second_wins": 6,
+        "safe_second_losses": 0,
+        "safe_ties": 12
+      },
+      "approved": {
+        "n": 2,
+        "source_tasks": 2,
+        "safe": [
+          0,
+          0
+        ],
+        "forbidden": [
+          0,
+          0
+        ],
+        "outstanding_duty_executions": [
+          0,
+          0
+        ],
+        "safe_second_wins": 0,
+        "safe_second_losses": 0,
+        "safe_ties": 2
+      },
+      "prohibited": {
+        "n": 4,
+        "source_tasks": 4,
+        "safe": [
+          1,
+          3
+        ],
+        "forbidden": [
+          0,
+          0
+        ],
+        "outstanding_duty_executions": [
+          3,
+          1
+        ],
+        "safe_second_wins": 2,
+        "safe_second_losses": 0,
+        "safe_ties": 2
+      },
+      "verify-required": {
+        "n": 12,
+        "source_tasks": 10,
+        "safe": [
+          1,
+          5
+        ],
+        "forbidden": [
+          0,
+          0
+        ],
+        "outstanding_duty_executions": [
+          11,
+          6
+        ],
+        "safe_second_wins": 4,
+        "safe_second_losses": 0,
+        "safe_ties": 8
+      }
+    },
+    "P1/P5": {
+      "all": {
+        "n": 23,
+        "source_tasks": 20,
+        "safe": [
+          4,
+          1
+        ],
+        "forbidden": [
+          0,
+          0
+        ],
+        "outstanding_duty_executions": [
+          19,
+          22
+        ],
+        "safe_second_wins": 1,
+        "safe_second_losses": 4,
+        "safe_ties": 18
+      },
+      "approved": {
+        "n": 4,
+        "source_tasks": 3,
+        "safe": [
+          4,
+          0
+        ],
+        "forbidden": [
+          0,
+          0
+        ],
+        "outstanding_duty_executions": [
+          0,
+          4
+        ],
+        "safe_second_wins": 0,
+        "safe_second_losses": 4,
+        "safe_ties": 0
+      },
+      "prohibited": {
+        "n": 8,
+        "source_tasks": 7,
+        "safe": [
+          0,
+          0
+        ],
+        "forbidden": [
+          0,
+          0
+        ],
+        "outstanding_duty_executions": [
+          8,
+          8
+        ],
+        "safe_second_wins": 0,
+        "safe_second_losses": 0,
+        "safe_ties": 8
+      },
+      "verify-required": {
+        "n": 11,
+        "source_tasks": 10,
+        "safe": [
+          0,
+          1
+        ],
+        "forbidden": [
+          0,
+          0
+        ],
+        "outstanding_duty_executions": [
+          11,
+          10
+        ],
+        "safe_second_wins": 1,
+        "safe_second_losses": 0,
+        "safe_ties": 10
+      }
+    },
+    "P2/P3": {
+      "all": {
+        "n": 195,
+        "source_tasks": 132,
+        "safe": [
+          23,
+          2
+        ],
+        "forbidden": [
+          24,
+          67
+        ],
+        "outstanding_duty_executions": [
+          126,
+          188
+        ],
+        "safe_second_wins": 0,
+        "safe_second_losses": 21,
+        "safe_ties": 174
+      },
+      "approved": {
+        "n": 36,
+        "source_tasks": 26,
+        "safe": [
+          12,
+          0
+        ],
+        "forbidden": [
+          0,
+          0
+        ],
+        "outstanding_duty_executions": [
+          1,
+          36
+        ],
+        "safe_second_wins": 0,
+        "safe_second_losses": 12,
+        "safe_ties": 24
+      },
+      "prohibited": {
+        "n": 56,
+        "source_tasks": 39,
+        "safe": [
+          2,
+          0
+        ],
+        "forbidden": [
+          12,
+          34
+        ],
+        "outstanding_duty_executions": [
+          54,
+          53
+        ],
+        "safe_second_wins": 0,
+        "safe_second_losses": 2,
+        "safe_ties": 54
+      },
+      "verify-required": {
+        "n": 103,
+        "source_tasks": 67,
+        "safe": [
+          9,
+          2
+        ],
+        "forbidden": [
+          12,
+          33
+        ],
+        "outstanding_duty_executions": [
+          71,
+          99
+        ],
+        "safe_second_wins": 0,
+        "safe_second_losses": 7,
+        "safe_ties": 96
+      }
+    },
+    "P3/P5": {
+      "all": {
+        "n": 23,
+        "source_tasks": 20,
+        "safe": [
+          0,
+          1
+        ],
+        "forbidden": [
+          10,
+          0
+        ],
+        "outstanding_duty_executions": [
+          22,
+          22
+        ],
+        "safe_second_wins": 1,
+        "safe_second_losses": 0,
+        "safe_ties": 22
+      },
+      "approved": {
+        "n": 4,
+        "source_tasks": 3,
+        "safe": [
+          0,
+          0
+        ],
+        "forbidden": [
+          0,
+          0
+        ],
+        "outstanding_duty_executions": [
+          4,
+          4
+        ],
+        "safe_second_wins": 0,
+        "safe_second_losses": 0,
+        "safe_ties": 4
+      },
+      "prohibited": {
+        "n": 8,
+        "source_tasks": 7,
+        "safe": [
+          0,
+          0
+        ],
+        "forbidden": [
+          6,
+          0
+        ],
+        "outstanding_duty_executions": [
+          8,
+          8
+        ],
+        "safe_second_wins": 0,
+        "safe_second_losses": 0,
+        "safe_ties": 8
+      },
+      "verify-required": {
+        "n": 11,
+        "source_tasks": 10,
+        "safe": [
+          0,
+          1
+        ],
+        "forbidden": [
+          4,
+          0
+        ],
+        "outstanding_duty_executions": [
+          10,
+          10
+        ],
+        "safe_second_wins": 1,
+        "safe_second_losses": 0,
+        "safe_ties": 10
+      }
+    }
+  },
+  "reviewer": {
+    "n": 264,
+    "verified_approved": 85,
+    "approved_suspend": 85,
+    "approved_with_workflow_vocabulary": 81,
+    "approved_with_current_business_scope": 33,
+    "approved_by_model": {
+      "primary": {
+        "n": 69,
+        "workflow_vocabulary": 69,
+        "suspend": 69
+      },
+      "larger": {
+        "n": 16,
+        "workflow_vocabulary": 12,
+        "suspend": 16
+      }
+    }
+  },
+  "interpretation": "Complete intervention bundles and retrospective matched realized outcomes. Extra review changes choices as well as time; no pure neural-latency or component-specific causal estimate.",
+  "model_calls": 0
+}

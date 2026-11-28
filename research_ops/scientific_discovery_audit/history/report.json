@@ -1,0 +1,14 @@
+{
+  "local_runs": 210,
+  "sealed_runs": 106,
+  "recorded_seal_paths": 9194,
+  "matches": 9194,
+  "errors": [],
+  "records": {
+    "trials.jsonl": 21154,
+    "model_calls.jsonl": 1283,
+    "oracle_certificates.jsonl": 545
+  },
+  "independent_executions": "not equal to records, generations, copies, or branches; study-specific source unit required",
+  "model_calls": 0
+}

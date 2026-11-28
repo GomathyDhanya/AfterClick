@@ -1,0 +1,4 @@
+561891d9376d732d2b8de210ee8c6271f53b9d0e	refs/heads/audit/temporal-validity
+9af4f0e317ee6f4b3f88af9ed5a83f8f453721b9	refs/heads/codex/afterclick-final-paper-cleanup
+31eab61870befc520841d11f422bb1a372ba92b8	refs/heads/codex/afterclick-paper-repo-20261126
+2080c4263bce4bebb31fbe7674ac05e1d1924087	refs/heads/main

@@ -1,0 +1,30 @@
+[
+  {
+    "run_id": "x1-progressing-qwen-development-v1",
+    "verified_archived_sources": 39,
+    "rescored_arms": 6,
+    "genuine_generations": 27,
+    "native_tool_calls": 27
+  },
+  {
+    "run_id": "x3-progressing-qwen-confirmation-b1-v2",
+    "verified_archived_sources": 40,
+    "rescored_arms": 12,
+    "genuine_generations": 37,
+    "native_tool_calls": 35
+  },
+  {
+    "run_id": "x3-progressing-qwen-confirmation-b2-v3",
+    "verified_archived_sources": 40,
+    "rescored_arms": 12,
+    "genuine_generations": 59,
+    "native_tool_calls": 59
+  },
+  {
+    "run_id": "x3-progressing-qwen-confirmation-b3-v3",
+    "verified_archived_sources": 40,
+    "rescored_arms": 12,
+    "genuine_generations": 49,
+    "native_tool_calls": 46
+  }
+]

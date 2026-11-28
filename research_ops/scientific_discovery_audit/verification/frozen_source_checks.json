@@ -1,0 +1,915 @@
+{
+  "frozen_checks": 180,
+  "frozen_matches": 180,
+  "git_blobs": 2754,
+  "git_blob_matches": 2754,
+  "checks": [
+    {
+      "category": "source_hashes",
+      "path": "afterclick/domain.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/control.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/__init__.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/api.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/research/witnesses.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/research/finance.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/research/controller.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/research/kernel.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/research/models.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/research/__init__.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/research/features.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/research/recoverability.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/research/dataset.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/research/search.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/research/study.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/oecr/build.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/oecr/client.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/oecr/__init__.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/oecr/experiment.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/oecr/lifecycle.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/oecr/analyze.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/recovery/planner.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/recovery/__init__.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/recovery/oracle.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/recovery/conditional.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/contracts/predicates.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/contracts/__init__.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/contracts/authorization.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/contracts/schema.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/tcope/gateway.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/tcope/tasks.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/tcope/controllers.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/tcope/workload_specs.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/tcope/budget.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/tcope/workloads.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/tcope/policy.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/tcope/__init__.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/tcope/belief.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/tcope/comparison.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/tcope/forecasts.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/tcope/experiments.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/tcope/lifecycle.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/tcope/workload_oracle.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/tcope/provenance.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/tcope/driver.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/tcope/analyze.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/agent/decision_schema.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/agent/gateway.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/agent/action_parser.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/agent/browser_observation.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/agent/__init__.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/agent/llm_policy.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/agent/inference.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/agent/modal_policy.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/completion_v12/qualify_finite.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/completion_v12/opsconsole.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/completion_v12/qualify_ops_negative.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/completion_v12/oracle_v2.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/completion_v12/attribute_history.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/completion_v12/ops_oracle.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/completion_v12/verify_graphs.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/completion_v12/enforcement.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/completion_v12/__init__.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/completion_v12/finite.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/completion_v12/historical.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/completion_v12/temporal_model.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/completion_v12/analyze_enforcement.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/completion_v12/contracts.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/completion_v12/program.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/completion_v12/freeze.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/completion_v12/qualify_ops.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/completion_v12/atlas.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/completion_v12/graphs.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/completion_v12/evidence.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/completion_v12/benchmark/runner.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/completion_v12/benchmark/finance.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/completion_v12/benchmark/audit.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/completion_v12/benchmark/register.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/completion_v12/benchmark/adversarial.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/completion_v12/benchmark/transport.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/completion_v12/benchmark/qualify_transport.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/completion_v12/benchmark/ui.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/completion_v12/benchmark/infrastructure.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/completion_v12/benchmark/design.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/completion_v12/benchmark/__init__.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/completion_v12/benchmark/flow.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/completion_v12/benchmark/domain_v12.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/completion_v12/benchmark/browser.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/completion_v12/benchmark/ops.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/completion_v12/benchmark/qualification.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/completion_v12/benchmark/oracle.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/extensions/dispatch_learning.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/extensions/dispatch_world.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/extensions/__init__.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/extensions/native_tools.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/extensions/interaction_trial.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/extensions/observability_study.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/extensions/dispatch_oracle.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/extensions/dispatch_sql.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/review/study_lifecycle.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/review/study_runner.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/review/finance.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/review/semantics.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/review/budgeted_transport.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/review/__init__.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/review/continuation.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/review/study_finance.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/review/undobench_adapter.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/review/progressing.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/review/paired.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/review/supervision/world.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/review/supervision/runner.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/review/supervision/gateway.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/review/supervision/policy.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/review/supervision/__init__.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/review/supervision/lifecycle.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/benchmarks/mock_finance.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/benchmarks/__init__.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/benchmarks/capabilities.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/evaluation/finance_oracle.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/evaluation/pilot.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/evaluation/capability_pilot.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/evaluation/recovery_reference.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/evaluation/mechanism_pilot.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/evaluation/__init__.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/evaluation/capability_oracle.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/evaluation/effect_oracle.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/evaluation/task_oracle.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/evaluation/modal_smoke.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/replay/server.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/replay/viewer.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/replay/adaptive_runner.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/replay/__init__.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/replay/semantic_alignment.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/replay/branch_compare.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/replay/demo.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/infrastructure/db.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/infrastructure/__init__.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/infrastructure/schema.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/model_sprint/gateway.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/model_sprint/finance.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/model_sprint/tasks.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/model_sprint/records.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/model_sprint/policy.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/model_sprint/__init__.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/model_sprint/diagnostic.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/model_sprint/oracle.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/model_sprint/driver.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/completion_v12/opsconsole.html",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "afterclick/completion_v12/benchmark/interface.html",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "research_ops/scripts/v12_graphs.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "research_ops/scripts/v12_statistics.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "research_ops/scripts/v12_independent_audit.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "research_ops/scripts/v12_external.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "research_ops/scripts/v12_verify_graphs.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "research_ops/scripts/v12_hierarchical.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "research_ops/scripts/v12_confirmatory_analysis.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "research_ops/scripts/v12_actuator_analysis.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "research_ops/scripts/v12_protocol.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "research_ops/scripts/v12_rescore.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "research_ops/completion_v12/cloud_worker.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "migrations/env.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "migrations/versions/0002_append_only.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "migrations/versions/0003_field_revisions.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "migrations/versions/0001_initial.py",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "pyproject.toml",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "uv.lock",
+      "matches": true
+    },
+    {
+      "category": "source_hashes",
+      "path": "alembic.ini",
+      "matches": true
+    },
+    {
+      "category": "gate_hashes",
+      "path": "artifacts/research_runs/v12-39-oracle-v2-reference-and-dev-rescoring/report.json",
+      "matches": true
+    },
+    {
+      "category": "gate_hashes",
+      "path": "research_ops/completion_v12/proposed_protocol_v4_final_credit_bound/PRE_TEST_DESIGN_REVISION.md",
+      "matches": true
+    },
+    {
+      "category": "gate_hashes",
+      "path": "artifacts/research_runs/v12-25-full-cohort-saved-evidence-audit-v1/report.json",
+      "matches": true
+    },
+    {
+      "category": "gate_hashes",
+      "path": "artifacts/research_runs/v12-40-independent-verifier-v2/results/report.json",
+      "matches": true
+    },
+    {
+      "category": "gate_hashes",
+      "path": "artifacts/research_runs/v12-41-final-dev-cluster-power/power.json",
+      "matches": true
+    },
+    {
+      "category": "gate_hashes",
+      "path": "artifacts/research_runs/v12-22-pre-freeze-regression-v1/regression-disposition.json",
+      "matches": true
+    },
+    {
+      "category": "gate_hashes",
+      "path": "artifacts/research_runs/v12-36-continuous-native-development-v1/registration.json",
+      "matches": true
+    },
+    {
+      "category": "gate_hashes",
+      "path": "artifacts/research_runs/v12-36-continuous-native-development-v1/queue-reconciliation.json",
+      "matches": true
+    },
+    {
+      "category": "gate_hashes",
+      "path": "artifacts/research_runs/v12-36-continuous-native-development-v1/lifecycle.json",
+      "matches": true
+    },
+    {
+      "category": "gate_hashes",
+      "path": "research_ops/completion_v12/proposed_protocol_v4_final_credit_bound/prospective-counts.json",
+      "matches": true
+    },
+    {
+      "category": "gate_hashes",
+      "path": "research_ops/completion_v12/proposed_protocol_v4_final_credit_bound/subsets.json",
+      "matches": true
+    },
+    {
+      "category": "gate_hashes",
+      "path": "research_ops/completion_v12/proposed_protocol_v4_final_credit_bound/source-worlds.json",
+      "matches": true
+    }
+  ],
+  "assignment_rows": 2904,
+  "assignment_statuses": {
+    "VALID": 1073,
+    "INVALID": 166,
+    "NOT_RUN": 1425,
+    "EXECUTED": 240
+  }
+}

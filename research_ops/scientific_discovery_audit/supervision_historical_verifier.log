@@ -1,0 +1,11 @@
+[
+  {
+    "run_id": "c1-supervisor-development-v1",
+    "archived_sources": 47,
+    "rescored_branches": 6,
+    "genuine_generations": 27,
+    "actor_native_calls": 21,
+    "supervisor_generations": 6,
+    "invalid_supervisor_recommendations": 3
+  }
+]

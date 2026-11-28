@@ -1,0 +1,35 @@
+561891d9376d732d2b8de210ee8c6271f53b9d0e 2026-11-27T23:50:36-05:00  (HEAD -> research/scientific-discovery-audit, origin/audit/temporal-validity, audit/temporal-validity) Audit historical temporal opportunities and native protection validity
+9af4f0e317ee6f4b3f88af9ed5a83f8f453721b9 2026-11-26T23:01:50-05:00  (origin/codex/afterclick-final-paper-cleanup) Refactor README
+99eff9f7d7400ebd45cb2cdab2aabf99bb6dd8db 2026-11-26T22:32:10-05:00  (codex/afterclick-final-paper-cleanup) Fix evidence navigation and record pushed-artifact verification
+a9ead3d701ea4f941b71a6702a84c4e17d3d091a 2026-11-26T22:24:20-05:00  Record fresh-checkout validation and final paper layout
+317b2180c1f6cfee3f940e449535b10d82f37423 2026-11-26T22:17:11-05:00  Consolidate AfterClick around the canonical LaTeX paper and immutable history
+31eab61870befc520841d11f422bb1a372ba92b8 2026-11-26T19:28:53-05:00  (origin/codex/afterclick-paper-repo-20261126, codex/afterclick-paper-repo-20261126) Add anonymous AfterClick paper, verified evidence, and repository organization
+2080c4263bce4bebb31fbe7674ac05e1d1924087 2026-11-25T21:48:35-05:00  (origin/main, codex/afterclick-v12-completion-20261125, codex/afterclick-publication-modal-20261126) Add AfterClick v12 benchmark and research deliverables
+a8778c954bed2d7e84d85eafd9a3792a5d8ea238 2026-11-25T13:19:05-05:00  Record passing 402-test v12 checkpoint and incomplete research gates
+4224a75d80617c4af712cd140be3e23e19a2de61 2026-11-25T13:17:12-05:00  Implement additive v12 graphs, finite proofs, OpsConsole and enforcement study
+e2147c4d5792c952f6356309cc4f499f01a91122 2026-11-24T19:22:00-05:00  (codex/temporal-recovery-study-20261123) Record final recoverability package and integrity verification
+c1cd765de3158d416e1cb0735c2853e70a14b356 2026-11-24T19:21:16-05:00  Unify recoverability evidence and complete empirical paper
+2401035038a19bd72210804794920f2fc0c96b8b 2026-11-24T14:33:53-05:00  Complete scoped observation-faithful replay study and contrary confirmation report
+96c343775954f92cac1f2b6434b7e31ba005943c 2026-11-24T02:14:37-05:00  Record verified extracted reproduction package and final handoff
+cedc89df584d9985846031d2afe0e65a5f828377 2026-11-24T02:11:37-05:00  Keep invalid confirmation estimates null in reproduced report
+ba732e36cd485aa74c2776f5d002717d617f70c0 2026-11-24T02:10:20-05:00  Report live timing study and inconclusive stale-browser confirmation
+26f098ef301945d7e31fb5218def016375f5ca9b 2026-11-24T00:48:34-05:00  Preserve authorized actions and match public-belief candidate conditions
+9503edc7e6cd8a925256cdd52d6a7a1a1ebda194 2026-11-24T00:38:30-05:00  Archive all frozen dependencies and environment in confirmation protocols
+c7d9b05170d9d136edea78090d7ed52b52285a38 2026-11-24T00:35:22-05:00  Qualify public-belief forecasts and shared finite budgets before locked confirmation
+8cb440d3b1046bd12e718902f4d71a3812b035f2 2026-11-23T23:38:06-05:00  Await public write acknowledgments and isolate conversation usage accounting
+c283657e36f1faeb4280a31312baba53e4e78f5e 2026-11-23T23:29:26-05:00  Implement public-belief live lookahead and bounded temporal controller baselines
+e8a60f7ba8b76bad80db9b065e0ef6d4de677b6d 2026-11-23T22:22:48-05:00  Qualify distinct asynchronous workloads and precise intervention receipts
+d9b3e21c715518864f8833f66ade36928b8c5419 2026-11-23T21:02:41-05:00  Prepare native live branch experiment with exact tool feedback provenance
+a6b1cfd884d3711df66b8fc7ae5d0e822a4fafc6 2026-11-23T20:49:58-05:00  Register user-designated existing 9B endpoint without raising project authorization
+3fc0fc981fd1e82070b68b58b2a8f18641618dc1 2026-11-23T20:46:49-05:00  Repair native commit semantics and qualify isolated continuation lifecycle
+baa2d90a4e40ecf807c8ad73ce60ce937a024237 2026-11-23T18:33:30-05:00  Record verified sprint reproduction bundle
+19392ac36889a56a16e810f014655d9d2e006e11 2026-11-23T18:32:03-05:00  Record model sprint source checkpoint and scientific handoff
+b7b53805a2bf937c1964c7994f3813469f9d2645 2026-11-23T18:31:06-05:00  Audit natural Qwen tool trajectories and stop at failed competence gate
+86a2731dc81d3f6b2f18a4e6bddbe5e27f3e691e 2026-11-23T15:15:11-05:00  Clarify synthetic controls and scope of controller conclusions
+4250f867b28ac56cee6269e857502d784b21e643 2026-11-23T15:12:33-05:00  Record observability source checkpoint and final handoff
+0ab532670ccbfd376fd9b8480895c715e55b4bf6 2026-11-23T15:11:28-05:00  Validate native tools and add locked observability recovery study
+2d578386c1d963e32ff2c21b4603374a09c9e5e3 2026-11-23T12:52:33-05:00  Record source checkpoint and sealed evidence handoff
+b74ae683e7fb995b50fc9240257e970deda6baf1 2026-11-23T12:51:59-05:00  Checkpoint temporal recovery study with locked baselines and reproducible evidence
+1fa4f02610a4e556b84a3984dc1e650b2b78cca7 2026-11-18T10:23:02-05:00  (tag: afterclick-sprint1, research/evidence-gated-2026, master) Archive sprint 1 local and isolated validation evidence
+dcc4d6b7561eada3eb6cdef754dd38b860c106f7 2026-11-17T20:57:09-05:00  Fix replay and field CAS validity; add three-family independent contract oracles
+34cc1f088bce54d1e9044adb9416fa0a8ad1b9ff 2026-11-17T20:40:41-05:00  (tag: afterclick-v0) Preserve validated AfterClick v0 prototype and original evidence

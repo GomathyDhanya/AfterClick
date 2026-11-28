@@ -1,0 +1,20 @@
+refs/audit/scientific-discovery/remote-cleanup-20261128 9af4f0e317ee6f4b3f88af9ed5a83f8f453721b9 Refactor README 
+refs/codex/turn-diffs/captures/1795884548598/4756de92-b247-4ad0-a401-d5a0db7574e0/base 63994a570ac4c863cdf095b4bafc4ce6dbcc4dba 
+refs/codex/turn-diffs/checkpoints/4296ae58a374cd5052ebf5c37cd6c22a/714c33fec3974e07042648175aa153af/1795588210812/04425c56-cbbc-4ba7-9b03-4a89b1071c9c 667fb2c98da64c73b700cc17d009995be56d9c5d 
+refs/codex/turn-diffs/checkpoints/780aa59ec51bc9790a4c539fdcd02d7c/36106f5fa8ab1e67f77af66186347739/1795841761666/4849974e-14ee-47ed-8126-938b6714db02 63994a570ac4c863cdf095b4bafc4ce6dbcc4dba 
+refs/codex/turn-diffs/checkpoints/c6eac9a52edb51ae20c83d203a0b85fe/89a174110833a01cc63fca3b17a70e2f/1795750495323/5df4c6b1-bb33-4cbf-8a6c-bf2541415f40 0f57752200bd8859ff6369820633af926d5bb15d 
+refs/heads/audit/temporal-validity 561891d9376d732d2b8de210ee8c6271f53b9d0e Audit historical temporal opportunities and native protection validity
+refs/heads/codex/afterclick-final-paper-cleanup 99eff9f7d7400ebd45cb2cdab2aabf99bb6dd8db Fix evidence navigation and record pushed-artifact verification
+refs/heads/codex/afterclick-paper-repo-20261126 31eab61870befc520841d11f422bb1a372ba92b8 Add anonymous AfterClick paper, verified evidence, and repository organization
+refs/heads/codex/afterclick-publication-modal-20261126 2080c4263bce4bebb31fbe7674ac05e1d1924087 Add AfterClick v12 benchmark and research deliverables
+refs/heads/codex/afterclick-v12-completion-20261125 2080c4263bce4bebb31fbe7674ac05e1d1924087 Add AfterClick v12 benchmark and research deliverables
+refs/heads/codex/temporal-recovery-study-20261123 e2147c4d5792c952f6356309cc4f499f01a91122 Record final recoverability package and integrity verification
+refs/heads/master 1fa4f02610a4e556b84a3984dc1e650b2b78cca7 Archive sprint 1 local and isolated validation evidence
+refs/heads/research/evidence-gated-2026 1fa4f02610a4e556b84a3984dc1e650b2b78cca7 Archive sprint 1 local and isolated validation evidence
+refs/heads/research/scientific-discovery-audit 561891d9376d732d2b8de210ee8c6271f53b9d0e Audit historical temporal opportunities and native protection validity
+refs/remotes/origin/audit/temporal-validity 561891d9376d732d2b8de210ee8c6271f53b9d0e Audit historical temporal opportunities and native protection validity
+refs/remotes/origin/codex/afterclick-final-paper-cleanup 9af4f0e317ee6f4b3f88af9ed5a83f8f453721b9 Refactor README 
+refs/remotes/origin/codex/afterclick-paper-repo-20261126 31eab61870befc520841d11f422bb1a372ba92b8 Add anonymous AfterClick paper, verified evidence, and repository organization
+refs/remotes/origin/main 2080c4263bce4bebb31fbe7674ac05e1d1924087 Add AfterClick v12 benchmark and research deliverables
+refs/tags/afterclick-sprint1 1fa4f02610a4e556b84a3984dc1e650b2b78cca7 Archive sprint 1 local and isolated validation evidence
+refs/tags/afterclick-v0 34cc1f088bce54d1e9044adb9416fa0a8ad1b9ff Preserve validated AfterClick v0 prototype and original evidence

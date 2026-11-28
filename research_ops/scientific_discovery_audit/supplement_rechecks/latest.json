@@ -1,0 +1,8 @@
+{
+  "attempt": "supplement_rechecks/attempt-000",
+  "checks": {
+    "actuator": true,
+    "external": true,
+    "late_delivery": true
+  }
+}

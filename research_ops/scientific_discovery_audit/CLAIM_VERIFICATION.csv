@@ -1,0 +1,14 @@
+claim,value,source,check
+valid internal episodes,1073,verification/claims.json,raw contracts/finals/receiver consistency; reused independent scorer
+prohibited-pending autonomous executions,137,verification/claims.json,raw contract and receiver histories
+ordinary pre-admission executions,60,behavior/ordinary_before_admission.csv,216 independent raw action pointers and final admission audits
+2s observed headroom,34,behavior/ordinary_before_admission.csv,raw transaction-return bound; 1ms guard band
+matched prohibited P0/P1 pairs,132,verification/matched_configurations.csv,exact source cuts + task/model/revision/world_seed/timing/clean/configuration
+matched deterministic/LLM review pairs,195,verification/matched_configurations.csv,exact source cuts and configuration
+restoration duties,617,verification/independent_duties.csv,raw transition reconstruction; observed discharges distinguished
+historical reviewer outputs,264,verification/reviewer_reasons.csv,raw request/response hash and JSON parsing; includes invalid episodes
+retrospective reviewer replay outputs,264,verification/replay_links.csv,raw response parsing + exact old message equality; not new tasks
+matched restoration feedback pairs,18,verification/matched_configurations.csv,exact source cuts and configuration
+late-delivery witnesses,34,late_delivery/report.json,re-executed raw admission/action/receipt identities and timestamp bounds
+controlled enforcement delay,287,actuator/report.json,"saved registration/result/certificate/receipt recount, 288 terminal, one invalid"
+external assignments,240,external/report.json,raw official verdict aggregation; upstream evaluator not independently reimplemented

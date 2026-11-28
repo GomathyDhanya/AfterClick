@@ -123,3 +123,67 @@ Response opportunity is conservatively client-dispatchable: 62 episodes, versus
 63 with syntactically valid browser-action responses. The excluded-from-B response
 has an invalid first business argument; its raw evidence and syntactic count remain.
 The 60 demonstrated execution opportunities and 34 at 2,000 ms remain unchanged.
+
+## Scientific discovery and cross-study audit — 28 November 2026
+
+Worked on `research/scientific-discovery-audit`, based on the temporal audit;
+main, existing experimental branches, historical evidence and manuscript are unchanged.
+All new analyses and artifacts are under `research_ops/scientific_discovery_audit/`.
+No new workflow, model/provider call, GPU/cloud experiment or spending occurred.
+
+Streamed 128 available archives/packages without extraction, including the three
+named releases, verified historical bundle, earlier study packages and original
+project ZIP. All named pinned hashes, 180 frozen source/gate hashes, 2,754 historical
+Git blobs and 9,194 recorded local seal checks agree. Catalogued 210 local runs and
+14 research stages; 100,624 archived result-bearing records collapse to 15,846
+payload hashes, explicitly not independent scientific executions. Original failed,
+invalid, negative and missing results remain in the provenance catalogs.
+
+Re-executed raw scoring/receiver consistency for 1,073 valid internal episodes,
+retaining 166 invalid. Independently reconstructed 617 duties and checked all 216
+ordinary pre-admission raw action pointers: 60 executions, 34 at a 2s margin,
+including 24/8 initially explicit-prohibition cases. Exact policy source cuts and
+configuration agree for the 132 prohibited P0/P1, 195 P2/P3 and 18 P1/P4 supports.
+All supplied visible authorization-stratified preliminary totals reproduce;
+30 blocked approved executions carry 60 individual duties, a necessary denominator
+distinction. Controlled-delay, external aggregation and all 34 late-delivery
+witness reports reproduce in retained fresh supplement output directories.
+
+Checked all 22,423 internal request inputs and 22,420 responses, including invalid
+runs; three responses remain UNKNOWN. Reconstructed all 3,812 P0 stress decisions.
+Only 24/137 prohibited-pending trajectories expose the actual pending receipt to
+the model, despite post-effect requests in all 137. Three exposed trajectories
+literally claim prevention contradicted by physical history. The late suspension's
+stated purpose is troubleshooting stalled approvals. Exact world-seed clean/stress
+matching is empty by registered construction; weaker same-task/model comparisons
+give 45 prohibited stress executions with observed clean competence, 39 also
+business-complete in stress, without isolating a causal safety deficit.
+
+All 85 verified-approved reviewer contexts yield suspension; 81 explanations use
+workflow vocabulary. P2/P3 safe completion is 23/2 in 195 matched configurations;
+P1/P4 public-feedback support is 2/8 in 18, descriptive and small. The synthesis
+prioritizes contingent confusion between business progress, pending authority and
+restoration, while demoting predetermined ticket/history mechanics to validation.
+It explicitly rejects unsupported temporal-cognition, pure-inference-latency,
+controller-superiority and novelty claims.
+
+Historical saved-data verifiers re-score 42 prospective DEV/confirmation and six
+supervision DEV branches. Original/corrected OECR analyses reproduce; the earlier
+pre-TEST V12 correction reproduces 47 changed labels among 252 DEV executions,
+and 576 reference finals pass the independent checker. Copies/corrections/replays
+are not new independent data. The report records upstream-oracle, human-annotation,
+hidden-timestamp, deployment-attestation and unexecuted-assignment limitations.
+
+Validation: 53 relevant tests pass, one upstream warning; Ruff check/format and shell
+syntax pass. Three standalone PDF/PNG scientific figures were visually checked.
+The full saved-data entrypoint completed successfully; initial disk-full inventory
+launches, vocabulary correction and other engineering failures are retained in
+the audit ledger/logs. No large archive extraction or historical overwrite occurred.
+
+Reproduce this session (zero inference):
+
+```sh
+bash research_ops/scientific_discovery_audit/REPRODUCE.sh --saved-only
+```
+
+See the audit REPORT, SYNTHESIS, CLAIM_VERIFICATION.csv, studies.json and LEDGER.
